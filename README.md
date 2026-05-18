@@ -1,4 +1,4 @@
-# **ReviewRadar AI: E-Commerce Sentiment Analyzer API**
+# **ReviewRadar AI: E-Commerce Sentiment Analyzer **
 
 An end-to-end NLP (Natural Language Processing) classification pipeline deployed as a high-performance FastAPI microservice. This system processes raw e-commerce reviews, integrates categorical metadata variations, handles data imbalance, and outputs clear, structured sentiment predictions along with precision confidence scores and actionable customer support flags.
 
@@ -118,17 +118,5 @@ FastAPI will serve an interactive, self-documenting Swagger UI suite. You can us
 * **Scikit-Learn & Joblib:** Core Machine Learning infrastructure, pipeline structuring, and serialization.
 * **NLTK (Natural Language Toolkit):** Foundational linguistic algorithms and morphological token filtering.
 * **Pandas & SciPy:** Sparse array operations, multidimensional row combining, and DataFrame manipulations.
-
-```
-
----
-
-### 🚀 Final Push Command
-Once you save this file into your `project2` folder, sync your repository to the cloud by running this last sequence in your terminal:
-
-```powershell
-git add README.md
-git commit -m "Docs: Added comprehensive production-ready README"
-git push origin main
 
 ```
