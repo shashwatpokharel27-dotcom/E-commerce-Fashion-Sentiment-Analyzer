@@ -13,30 +13,23 @@ An end-to-end NLP (Natural Language Processing) classification pipeline deployed
 
 ---
 
-## **📁 Repository Structure**
+## 📂 Repository Structure
+```text
+project2/
+│
+├── Model/                      # Compressed ML Artifacts (Excluded from Git)
+│   ├── dummy_cols.pkl          # One-Hot Encoding Template
+│   ├── sentiment_model.pkl     # Trained Classifier Binary
+│   └── tfidf.pkl               # Fitted TF-IDF Vectorizer Matrix
+│
+├── Model_training/             
+│   └── main.ipynb              # Jupyter Notebook containing EDA & Pipeline Training
+│
+├── main.py                     # Primary FastAPI Application Gateway
+├── requirements.txt            # Isolated Production Dependency Mapping
+└── .gitignore                  # Active Git Tracking Exclusions
 
-* **project2/**
-    * **Model/** — *Compressed ML Artifacts (Excluded from Git tracking)*
-        * **dummy_cols.pkl** — *One-Hot Categorical Encoding Template Switch matrix*
-        * **sentiment_model.pkl** — *Main Trained Classifier Machine Learning Binary*
-        * **tfidf.pkl** — *Fitted Text Frequency-Inverse Document Vectorizer Matrix*
-    * **Model_training/** — *Core Pipeline Training Workspace*
-        * **main.ipynb** — *Jupyter Notebook containing full EDA, data balance, & model tuning*
-    * **main.py** — *Primary High-Performance FastAPI Application API Gateway*
-    * **requirements.txt** — *Isolated Production Module Dependency Mapping*
-    * **.gitignore** — *Active Folder Tracking Rules & File Exclusions*
-
----
-
-## **📦 Local Installation & Setup**
-
-### **1. Environment Activation**
-
-Ensure you are inside the `project2` workspace directory within your terminal, then activate your Python virtual environment:
-
-```bash
-# Windows PowerShell
-(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "..\..\venv\Scripts\Activate.ps1")
+```
 
 ---
 
@@ -83,25 +76,37 @@ FastAPI will serve an interactive, self-documenting Swagger UI suite. You can us
 
 ```json
 {
-  "review": "This product was amazing and great quality!",
-  "summary": "Good quality product",
+  "review": "The material is terrible and it tore after a single wash.",
+  "summary": "Horrible quality piece",
   "size": "small",
   "color": "black",
   "verified": 1,
   "year": 2026
 }
+
 ```
 
 ### Example Output Response Payload
 
 ```json
 {
-  "prediction": 1,
-  "sentiment": "Positive",
-  "processed_review": "good qualiti product product amaz great qualiti",
-  "metrics": {
-    "review_length": 43,
-    "summary_length": 20
+  "status": "success",
+  "analysis": {
+    "sentiment": "Negative",
+    "prediction_code": 0,
+    "confidence": "94.50%"
+  },
+  "actionable_insights": {
+    "flag_for_customer_support": true,
+    "alert_priority": "High"
+  },
+  "metadata": {
+    "processed_text": "horribl qualiti piec materi terribl tore singl wash",
+    "char_count": 55,
+    "raw_probabilities": {
+      "negative": 0.945,
+      "positive": 0.055
+    }
   }
 }
 
@@ -116,3 +121,14 @@ FastAPI will serve an interactive, self-documenting Swagger UI suite. You can us
 
 ```
 
+---
+
+### 🚀 Final Push Command
+Once you save this file into your `project2` folder, sync your repository to the cloud by running this last sequence in your terminal:
+
+```powershell
+git add README.md
+git commit -m "Docs: Added comprehensive production-ready README"
+git push origin main
+
+```
