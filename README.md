@@ -1,33 +1,42 @@
-```markdown
-# ReviewRadar AI: E-Commerce Sentiment Analyzer API
+# **ReviewRadar AI: E-Commerce Sentiment Analyzer API**
 
 An end-to-end NLP (Natural Language Processing) classification pipeline deployed as a high-performance FastAPI microservice. This system processes raw e-commerce reviews, integrates categorical metadata variations, handles data imbalance, and outputs clear, structured sentiment predictions along with precision confidence scores and actionable customer support flags.
 
-## 🚀 Key Features
-- **Complete NLP Preprocessing Pipeline:** Features custom tokenization, lowercasing, regex-driven symbol stripping, NLTK stopword elimination, and grammatical Porter Stemming.
-- **Robust Feature Engineering:** Combines high-dimensional TF-IDF text vectors with one-hot encoded product traits (Size and Color dummy columns) and historical numeric metrics.
-- **Production-Ready API Response:** Built using FastAPI and Pydantic schemas, returning structured, nested JSON objects complete with class probabilities.
-- **Automated Business Logic:** Automatically evaluates model confidence intervals (`predict_proba`) to instantly raise priority support flags for frustrated customers.
+---
+
+## **🚀 Key Features**
+
+* **Complete NLP Preprocessing Pipeline:** Features custom tokenization, lowercasing, regex-driven symbol stripping, NLTK stopword elimination, and grammatical Porter Stemming.
+* **Robust Feature Engineering:** Combines high-dimensional TF-IDF text vectors with one-hot encoded product traits (Size and Color dummy columns) and historical numeric metrics.
+* **Production-Ready API Response:** Built using FastAPI and Pydantic schemas, returning structured, nested JSON objects complete with class probabilities.
+* **Automated Business Logic:** Automatically evaluates model confidence intervals (`predict_proba`) to instantly raise priority support flags for frustrated customers.
 
 ---
 
-## 📂 Repository Structure
-```text
-project2/
-│
-├── Model/                      # Compressed ML Artifacts (Excluded from Git)
-│   ├── dummy_cols.pkl          # One-Hot Encoding Template
-│   ├── sentiment_model.pkl     # Trained Classifier Binary
-│   └── tfidf.pkl               # Fitted TF-IDF Vectorizer Matrix
-│
-├── Model_training/             
-│   └── main.ipynb              # Jupyter Notebook containing EDA & Pipeline Training
-│
-├── main.py                     # Primary FastAPI Application Gateway
-├── requirements.txt            # Isolated Production Dependency Mapping
-└── .gitignore                  # Active Git Tracking Exclusions
+## **📁 Repository Structure**
 
-```
+* **project2/**
+    * **Model/** — *Compressed ML Artifacts (Excluded from Git tracking)*
+        * **dummy_cols.pkl** — *One-Hot Categorical Encoding Template Switch matrix*
+        * **sentiment_model.pkl** — *Main Trained Classifier Machine Learning Binary*
+        * **tfidf.pkl** — *Fitted Text Frequency-Inverse Document Vectorizer Matrix*
+    * **Model_training/** — *Core Pipeline Training Workspace*
+        * **main.ipynb** — *Jupyter Notebook containing full EDA, data balance, & model tuning*
+    * **main.py** — *Primary High-Performance FastAPI Application API Gateway*
+    * **requirements.txt** — *Isolated Production Module Dependency Mapping*
+    * **.gitignore** — *Active Folder Tracking Rules & File Exclusions*
+
+---
+
+## **📦 Local Installation & Setup**
+
+### **1. Environment Activation**
+
+Ensure you are inside the `project2` workspace directory within your terminal, then activate your Python virtual environment:
+
+```bash
+# Windows PowerShell
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "..\..\venv\Scripts\Activate.ps1")
 
 ---
 
@@ -106,6 +115,4 @@ FastAPI will serve an interactive, self-documenting Swagger UI suite. You can us
 * **Pandas & SciPy:** Sparse array operations, multidimensional row combining, and DataFrame manipulations.
 
 ```
-
----
 
